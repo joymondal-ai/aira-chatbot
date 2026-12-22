@@ -1,0 +1,8 @@
+{
+  "name": "aira",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "ai": { "binding": "AI" },
+  "routes": [{ "pattern": "aixpertshub.com/*", "zone_name": "aixpertshub.com" }]
+}
