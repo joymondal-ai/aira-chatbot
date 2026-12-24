@@ -7,3 +7,7 @@ The chat assistant on [aixpertshub.com](https://aixpertshub.com). A single Cloud
 - Edit `FACTS` and `QUICK` in `src/index.js` when prices or services change.
 - The route in `wrangler.jsonc` is for aixpertshub.com. Change it to use the Worker on another site.
 - To remove Aira from the site, delete the route `aixpertshub.com/*` from the Worker.
+
+## License
+
+[MIT](LICENSE)
